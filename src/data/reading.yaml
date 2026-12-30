@@ -27,3 +27,7 @@
 - { title: Between Two Fires, author: Christopher Buehlman, pages: 465, finished: 2026-10-19, format: ebook }
 - { title: Bloodline, author: Will Wight, pages: 376, finished: 2026-10-31, format: paperback }
 - { title: 'As You Wake, Break the Shell', author: Becky Chambers, pages: 470, finished: 2026-11-15, format: hardcover }
+# These three: order is right, finish dates are approximate.
+- { title: A Parade of Horribles, author: Matt Dinniman, pages: 704, finished: 2026-12-30, format: hardcover }
+- { title: Reaper, author: Will Wight, pages: 486, finished: 2026-12-30, format: paperback }
+- { title: Dreadgod, author: Will Wight, pages: 484, finished: 2026-12-30, format: paperback }

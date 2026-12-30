@@ -3,7 +3,7 @@ layout: ../layouts/Page.astro
 title: Now
 prompt: $ cat now.md
 intro: What I'm into at the moment.
-updated: 2026-11-16
+updated: 2026-12-30
 # The "read this year" book stack comes from src/data/reading.yaml.
 bookStack: true
 #
@@ -20,17 +20,20 @@ bookStack: true
 # src/data/reading.yaml (finished) is left out automatically.
 now:
   - label: reading
-    title: A Parade of Horribles
-    note: Matt Dinniman
-    image: now/a-parade-of-horribles.jpg
+    title: Waybound
+    note: Will Wight
+    image: now/waybound.jpg
   - label: listening to
     title: BILMURI
     note: American Motor Sports
     image: now/bilmuri-american-motor-sports.jpg
     alt: Cover of the BILMURI album American Motor Sports
   - label: watching
-    title: New Girl
-    image: now/new-girl.jpg
+    title: Bob's Burgers
+    image: now/bobs-burgers.jpg
+  - label: watching
+    title: The Office
+    image: favorites/the-office.jpg
 #
 # Favorites: one group per heading. Set `logos: true` for logo-style images.
 favorites:

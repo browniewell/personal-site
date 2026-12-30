@@ -1,7 +1,7 @@
 import type { ImageMetadata } from 'astro';
 
 // Every image under src/assets, so markdown frontmatter can refer to one by path,
-// e.g. `image: now/new-girl.jpg` means src/assets/now/new-girl.jpg.
+// e.g. `image: now/bobs-burgers.jpg` means src/assets/now/bobs-burgers.jpg.
 const images = import.meta.glob<{ default: ImageMetadata }>('/src/assets/**/*.{jpg,jpeg,png,webp,avif}', {
   eager: true,
 });
